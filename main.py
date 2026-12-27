@@ -6,8 +6,8 @@ watching someone type and then stop, with one believable personal detail.
 """
 
 LINE = (
-    "Three dots for 90 seconds, then gone - I ate both fortune cookies "
-    "I'd saved for us, so technically I got closure and dessert."
+    "Three dots for 90 seconds, then nothing - I ate both fortune cookies "
+    "I'd saved for us; I got closure, dessert, and a fortune saying 'wait.'"
 )
 
 
